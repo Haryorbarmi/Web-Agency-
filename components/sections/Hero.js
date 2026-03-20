@@ -80,7 +80,7 @@ export default function Hero() {
           </div>
           <div className="mt-8 opacity-0 hero-btn">
             <button onClick={toggleContact} className="border border-gray-300 px-8 py-3 rounded-full text-sm font-semibold uppercase tracking-wide hover:bg-black hover:text-white transition-all duration-300 flex items-center gap-2 group mx-auto bg-white/50 backdrop-blur-sm">
-              Challenge Us <span className="group-hover:rotate-90 transition-transform duration-300">↓</span>
+              Work with Us <span className="group-hover:rotate-90 transition-transform duration-300">↓</span>
             </button>
           </div>
         </div>
