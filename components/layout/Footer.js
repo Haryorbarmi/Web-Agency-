@@ -35,7 +35,7 @@ export default function Footer() {
           <div className="flex flex-col gap-3">
             <h4 className="text-white font-bold mb-2">Contact</h4>
             <button onClick={toggleContact} className="hover:text-white transition text-left">Get In Touch</button>
-            <a href="mailto:hello@dailymode.nl" className="hover:text-white transition">hello@dailymode.nl</a>
+            <a href="mailto:hello@dijify.nl" className="hover:text-white transition">hello@dijify.nl</a>
             <a href="tel:+31850211121" className="hover:text-white transition">+31 85 021 11 21</a>
           </div>
           <div className="flex flex-col gap-3">

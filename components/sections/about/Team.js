@@ -1,9 +1,9 @@
 export default function Team() {
   const team = [
     {
-      name: "Alex van der Berg",
+      name: "Ogunjobi Ayobami",
       role: "Founder & CEO",
-      image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      image: "/ceo.jpg",
       bio: "Visionary leader with 10+ years in digital transformation"
     },
     {
